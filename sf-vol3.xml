@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Software Foundations in Lean 第3巻：型システム オーディオブック</title>
+    <link>https://github.com/stockedge/sf-in-lean-ja/releases/tag/audiobook-ts-2026-11</link>
+    <description>Software Foundations in Lean 日本語版の音声版。（全10章・約5.6時間）</description>
+    <language>ja</language>
+    <itunes:author>stockedge</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Software Foundations in Lean 第3巻 型システム 本書について</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/00_p000.mp3" length="936683" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/00_p000.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 20:04:56 GMT</pubDate>
+      <itunes:duration>0:01:57</itunes:duration>
+    </item>
+    <item>
+      <title>第1章、まえがき</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/01_p001.mp3" length="3120250" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/01_p001.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 20:14:56 GMT</pubDate>
+      <itunes:duration>0:06:30</itunes:duration>
+    </item>
+    <item>
+      <title>第2章、スラング：算術式とブール式</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/02_p002.mp3" length="9626965" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/02_p002.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 20:24:56 GMT</pubDate>
+      <itunes:duration>0:20:03</itunes:duration>
+    </item>
+    <item>
+      <title>第3章、スモールステップ意味論：スモールステップ操作的意味論</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/03_p003.mp3" length="23625148" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/03_p003.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 20:34:56 GMT</pubDate>
+      <itunes:duration>0:49:13</itunes:duration>
+    </item>
+    <item>
+      <title>第4章、型：型システム</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/04_p004.mp3" length="14253763" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/04_p004.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 20:44:56 GMT</pubDate>
+      <itunes:duration>0:29:42</itunes:duration>
+    </item>
+    <item>
+      <title>第5章、エスティーエルシー：単純型付きラムダ計算</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/05_p005.mp3" length="17331370" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/05_p005.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 20:54:56 GMT</pubDate>
+      <itunes:duration>0:36:06</itunes:duration>
+    </item>
+    <item>
+      <title>第6章、エスティーエルシーの性質：エスティーエルシーの性質</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/06_p006.mp3" length="18251257" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/06_p006.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 21:04:56 GMT</pubDate>
+      <itunes:duration>0:38:01</itunes:duration>
+    </item>
+    <item>
+      <title>第7章、単純型付きラムダ計算の拡張</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/07_p007.mp3" length="17712277" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/07_p007.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 21:14:56 GMT</pubDate>
+      <itunes:duration>0:36:54</itunes:duration>
+    </item>
+    <item>
+      <title>第8章、Sub：部分型付け</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/08_p008.mp3" length="29681155" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/08_p008.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 21:24:56 GMT</pubDate>
+      <itunes:duration>1:01:50</itunes:duration>
+    </item>
+    <item>
+      <title>第9章、参照：可変な参照の型付け</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/09_p009.mp3" length="26474387" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-ts-2026-11/09_p009.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 21:34:56 GMT</pubDate>
+      <itunes:duration>0:55:09</itunes:duration>
+    </item>
+  </channel>
+</rss>

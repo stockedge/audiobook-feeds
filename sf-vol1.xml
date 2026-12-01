@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Software Foundations in Lean 第1巻：論理の基礎 オーディオブック</title>
+    <link>https://github.com/stockedge/sf-in-lean-ja/releases/tag/audiobook-lf-2026-11</link>
+    <description>Software Foundations in Lean 日本語版の音声版。（全14章・約8.9時間）</description>
+    <language>ja</language>
+    <itunes:author>stockedge</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Software Foundations in Lean 第1巻 論理の基礎 本書について</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/00_p000.mp3" length="946283" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/00_p000.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:06:42 GMT</pubDate>
+      <itunes:duration>0:01:58</itunes:duration>
+    </item>
+    <item>
+      <title>第1章、まえがき</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/01_p001.mp3" length="11443450" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/01_p001.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:16:42 GMT</pubDate>
+      <itunes:duration>0:23:50</itunes:duration>
+    </item>
+    <item>
+      <title>第2章、基礎：リーンにおける関数型プログラミング</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/02_p002.mp3" length="34849258" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/02_p002.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:26:42 GMT</pubDate>
+      <itunes:duration>1:12:36</itunes:duration>
+    </item>
+    <item>
+      <title>第3章、帰納法：帰納法による証明</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/03_p003.mp3" length="16415698" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/03_p003.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:36:42 GMT</pubDate>
+      <itunes:duration>0:34:12</itunes:duration>
+    </item>
+    <item>
+      <title>第4章、リーンの活用：証明支援系の力を最大限に引き出す</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/04_p004.mp3" length="9101491" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/04_p004.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:46:42 GMT</pubDate>
+      <itunes:duration>0:18:58</itunes:duration>
+    </item>
+    <item>
+      <title>第5章、リスト：構造化データの扱い</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/05_p005.mp3" length="15969301" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/05_p005.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:56:42 GMT</pubDate>
+      <itunes:duration>0:33:16</itunes:duration>
+    </item>
+    <item>
+      <title>第6章、多相性：多相性と高階関数</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/06_p006.mp3" length="20127058" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/06_p006.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 16:06:42 GMT</pubDate>
+      <itunes:duration>0:41:56</itunes:duration>
+    </item>
+    <item>
+      <title>第7章、タクティク：より基本的なタクティク</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/07_p007.mp3" length="22506145" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/07_p007.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 16:16:42 GMT</pubDate>
+      <itunes:duration>0:46:53</itunes:duration>
+    </item>
+    <item>
+      <title>第8章、リーンにおける論理</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/08_p008.mp3" length="33792265" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/08_p008.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 16:26:42 GMT</pubDate>
+      <itunes:duration>1:10:24</itunes:duration>
+    </item>
+    <item>
+      <title>第9章、インドプロップ：帰納的に定義された命題</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/09_p009.mp3" length="24607976" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/09_p009.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 16:36:42 GMT</pubDate>
+      <itunes:duration>0:51:16</itunes:duration>
+    </item>
+    <item>
+      <title>第10章、証明オブジェクト：カリー・ハワード対応</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/10_p010.mp3" length="20951529" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/10_p010.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 16:46:42 GMT</pubDate>
+      <itunes:duration>0:43:39</itunes:duration>
+    </item>
+    <item>
+      <title>第11章、自動化：より高度な自動化</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/11_p011.mp3" length="16934676" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/11_p011.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 16:56:42 GMT</pubDate>
+      <itunes:duration>0:35:17</itunes:duration>
+    </item>
+    <item>
+      <title>第12章、型クラス</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/12_p012.mp3" length="28738236" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/12_p012.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 17:06:42 GMT</pubDate>
+      <itunes:duration>0:59:52</itunes:duration>
+    </item>
+    <item>
+      <title>第13章、あとがき</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/13_p013.mp3" length="1196220" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-lf-2026-11/13_p013.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 17:16:42 GMT</pubDate>
+      <itunes:duration>0:02:29</itunes:duration>
+    </item>
+  </channel>
+</rss>

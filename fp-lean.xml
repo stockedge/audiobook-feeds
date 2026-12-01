@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lean による関数型プログラミング（Functional Programming in Lean 日本語版）オーディオブック</title>
+    <link>https://github.com/stockedge/fp-lean-ja/releases/tag/audiobook-verso-2026-11</link>
+    <description>Functional Programming in Lean 日本語版の音声版。原著：Functional Programming in Lean（David Thrane Christiansen）。（全14章・約14.6時間）</description>
+    <language>ja</language>
+    <itunes:author>stockedge</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Lean による関数型プログラミング</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/00_ch00.mp3" length="1171848" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/00_ch00.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 22:14:13 GMT</pubDate>
+      <itunes:duration>0:02:26</itunes:duration>
+    </item>
+    <item>
+      <title>イントロダクション</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/01_ch01.mp3" length="6149623" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/01_ch01.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 22:24:13 GMT</pubDate>
+      <itunes:duration>0:12:49</itunes:duration>
+    </item>
+    <item>
+      <title>謝辞</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/02_ch02.mp3" length="1451746" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/02_ch02.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 22:34:13 GMT</pubDate>
+      <itunes:duration>0:03:01</itunes:duration>
+    </item>
+    <item>
+      <title>1. Lean を知る</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/03_ch03.mp3" length="65121069" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/03_ch03.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 22:44:13 GMT</pubDate>
+      <itunes:duration>2:15:40</itunes:duration>
+    </item>
+    <item>
+      <title>2. ハローワールド!</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/04_ch04.mp3" length="31184885" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/04_ch04.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 22:54:13 GMT</pubDate>
+      <itunes:duration>1:04:58</itunes:duration>
+    </item>
+    <item>
+      <title>休憩：命題・証明・リストの添え字アクセス</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/05_ch05.mp3" length="9908824" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/05_ch05.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 23:04:13 GMT</pubDate>
+      <itunes:duration>0:20:39</itunes:duration>
+    </item>
+    <item>
+      <title>3. オーバーロードと型クラス</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/06_ch06.mp3" length="54299779" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/06_ch06.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 23:14:13 GMT</pubDate>
+      <itunes:duration>1:53:07</itunes:duration>
+    </item>
+    <item>
+      <title>4. モナド</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/07_ch07.mp3" length="39109672" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/07_ch07.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 23:24:13 GMT</pubDate>
+      <itunes:duration>1:21:29</itunes:duration>
+    </item>
+    <item>
+      <title>5. 関手・アプリカティブ関手・モナド</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/08_ch08.mp3" length="40852111" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/08_ch08.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 23:34:13 GMT</pubDate>
+      <itunes:duration>1:25:06</itunes:duration>
+    </item>
+    <item>
+      <title>6. モナド変換子</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/09_ch09.mp3" length="44694386" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/09_ch09.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 23:44:13 GMT</pubDate>
+      <itunes:duration>1:33:07</itunes:duration>
+    </item>
+    <item>
+      <title>7. 依存型によるプログラミング</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/10_ch10.mp3" length="56178503" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/10_ch10.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 23:54:13 GMT</pubDate>
+      <itunes:duration>1:57:02</itunes:duration>
+    </item>
+    <item>
+      <title>休憩：タクティク・帰納法・証明</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/11_ch11.mp3" length="10620938" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/11_ch11.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 00:04:13 GMT</pubDate>
+      <itunes:duration>0:22:08</itunes:duration>
+    </item>
+    <item>
+      <title>8. プログラミング・証明・パフォーマンス</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/12_ch12.mp3" length="57668438" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/12_ch12.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 00:14:13 GMT</pubDate>
+      <itunes:duration>2:00:08</itunes:duration>
+    </item>
+    <item>
+      <title>9. 次のステップ</title>
+      <enclosure url="https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/13_ch13.mp3" length="1781042" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/fp-lean-ja/releases/download/audiobook-verso-2026-11/13_ch13.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 00:24:13 GMT</pubDate>
+      <itunes:duration>0:03:43</itunes:duration>
+    </item>
+  </channel>
+</rss>

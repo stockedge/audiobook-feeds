@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Software Foundations in Lean 第2巻：ホーア論理 オーディオブック</title>
+    <link>https://github.com/stockedge/sf-in-lean-ja/releases/tag/audiobook-hl-2026-11</link>
+    <description>Software Foundations in Lean 日本語版の音声版。（全7章・約3.8時間）</description>
+    <language>ja</language>
+    <itunes:author>stockedge</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Software Foundations in Lean 第2巻 ホーア論理 本書について</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/00_p000.mp3" length="932842" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/00_p000.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 18:31:08 GMT</pubDate>
+      <itunes:duration>0:01:57</itunes:duration>
+    </item>
+    <item>
+      <title>第1章、まえがき</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/01_p001.mp3" length="3182073" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/01_p001.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 18:41:08 GMT</pubDate>
+      <itunes:duration>0:06:38</itunes:duration>
+    </item>
+    <item>
+      <title>第2章、スラング：算術式とブール式</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/02_p002.mp3" length="9626964" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/02_p002.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 18:51:08 GMT</pubDate>
+      <itunes:duration>0:20:03</itunes:duration>
+    </item>
+    <item>
+      <title>第3章、インプ：単純な命令型プログラム</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/03_p003.mp3" length="16287642" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/03_p003.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 19:01:08 GMT</pubDate>
+      <itunes:duration>0:33:56</itunes:duration>
+    </item>
+    <item>
+      <title>第4章、イキヴ：プログラムの同値性</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/04_p004.mp3" length="20052756" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/04_p004.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 19:11:08 GMT</pubDate>
+      <itunes:duration>0:41:46</itunes:duration>
+    </item>
+    <item>
+      <title>第5章、ホーア：ホーア論理、パート I</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/05_p005.mp3" length="32017238" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/05_p005.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 19:21:08 GMT</pubDate>
+      <itunes:duration>1:06:42</itunes:duration>
+    </item>
+    <item>
+      <title>第6章、ホーア2：ホーア論理、第2部</title>
+      <enclosure url="https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/06_p006.mp3" length="26088275" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/sf-in-lean-ja/releases/download/audiobook-hl-2026-11/06_p006.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 19:31:08 GMT</pubDate>
+      <itunes:duration>0:54:21</itunes:duration>
+    </item>
+  </channel>
+</rss>
