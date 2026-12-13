@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Railsガイド オーディオブック</title>
+    <link>https://railsguides.jp/</link>
+    <description>Railsガイド（railsguides.jp）の音声版。コードブロックは読み上げを省略。全77ガイド中30ガイド・約13.4時間（生成済み分）</description>
+    <language>ja</language>
+    <itunes:author>stockedge</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ruby on Rails 2.2 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/01_2_2_release_notes.mp3" length="15947646" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/01_2_2_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:duration>0:22:07</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 2.3 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/02_2_3_release_notes.mp3" length="20360677" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/02_2_3_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 05:10:00 +0000</pubDate>
+      <itunes:duration>0:42:25</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 3.0 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/03_3_0_release_notes.mp3" length="18932197" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/03_3_0_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 05:20:00 +0000</pubDate>
+      <itunes:duration>0:39:26</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 3.1 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/04_3_1_release_notes.mp3" length="15558942" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/04_3_1_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:00 +0000</pubDate>
+      <itunes:duration>0:25:53</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 3.2 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/05_3_2_release_notes.mp3" length="13445118" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/05_3_2_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 05:40:00 +0000</pubDate>
+      <itunes:duration>0:27:58</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 4.0 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/06_4_0_release_notes.mp3" length="16344174" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/06_4_0_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 05:50:00 +0000</pubDate>
+      <itunes:duration>0:19:26</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 4.1 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/07_4_1_release_notes.mp3" length="15779022" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/07_4_1_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>0:26:15</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 4.2 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/08_4_2_release_notes.mp3" length="14118846" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/08_4_2_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:10:00 +0000</pubDate>
+      <itunes:duration>0:29:22</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 5.0 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/09_5_0_release_notes.mp3" length="18552037" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/09_5_0_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:20:00 +0000</pubDate>
+      <itunes:duration>0:38:38</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 5.1 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/10_5_1_release_notes.mp3" length="15060318" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/10_5_1_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:30:00 +0000</pubDate>
+      <itunes:duration>0:20:53</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails 5.2 リリースノート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/11_5_2_release_notes.mp3" length="14511678" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/11_5_2_release_notes.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:40:00 +0000</pubDate>
+      <itunes:duration>0:30:11</itunes:duration>
+    </item>
+    <item>
+      <title>Action Cable の概要</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/19_action_cable_overview.mp3" length="15456942" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/19_action_cable_overview.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:50:00 +0000</pubDate>
+      <itunes:duration>0:25:43</itunes:duration>
+    </item>
+    <item>
+      <title>Action Controller の高度なトピック</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/20_action_controller_advanced_topics.mp3" length="14077662" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/20_action_controller_advanced_topics.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>0:23:25</itunes:duration>
+    </item>
+    <item>
+      <title>Action Controller の概要</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/21_action_controller_overview.mp3" length="21062437" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/21_action_controller_overview.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 07:10:00 +0000</pubDate>
+      <itunes:duration>0:43:52</itunes:duration>
+    </item>
+    <item>
+      <title>Action Mailbox の基礎</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/22_action_mailbox_basics.mp3" length="16147710" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/22_action_mailbox_basics.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 07:20:00 +0000</pubDate>
+      <itunes:duration>0:16:47</itunes:duration>
+    </item>
+    <item>
+      <title>Action Mailer の基礎</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/23_action_mailer_basics.mp3" length="16259262" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/23_action_mailer_basics.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 07:30:00 +0000</pubDate>
+      <itunes:duration>0:27:03</itunes:duration>
+    </item>
+    <item>
+      <title>Action Text の概要</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/24_action_text_overview.mp3" length="14960862" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/24_action_text_overview.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 07:40:00 +0000</pubDate>
+      <itunes:duration>0:17:47</itunes:duration>
+    </item>
+    <item>
+      <title>Action View ヘルパー</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/25_action_view_helpers.mp3" length="14328942" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/25_action_view_helpers.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 07:50:00 +0000</pubDate>
+      <itunes:duration>0:23:50</itunes:duration>
+    </item>
+    <item>
+      <title>Action View の概要</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/26_action_view_overview.mp3" length="16757742" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/26_action_view_overview.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>0:27:53</itunes:duration>
+    </item>
+    <item>
+      <title>Active Job の基礎</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/27_active_job_basics.mp3" length="19407397" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/27_active_job_basics.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:10:00 +0000</pubDate>
+      <itunes:duration>0:40:25</itunes:duration>
+    </item>
+    <item>
+      <title>Active Record の基礎</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/29_active_record_basics.mp3" length="16392318" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/29_active_record_basics.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:20:00 +0000</pubDate>
+      <itunes:duration>0:22:44</itunes:duration>
+    </item>
+    <item>
+      <title>Active Record の複合主キー</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/31_active_record_composite_primary_keys.mp3" length="7463550" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/31_active_record_composite_primary_keys.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:30:00 +0000</pubDate>
+      <itunes:duration>0:07:45</itunes:duration>
+    </item>
+    <item>
+      <title>Active Record と暗号化</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/32_active_record_encryption.mp3" length="13744446" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/32_active_record_encryption.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:40:00 +0000</pubDate>
+      <itunes:duration>0:28:35</itunes:duration>
+    </item>
+    <item>
+      <title>Active Record マイグレーション</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/33_active_record_migrations.mp3" length="28213861" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/33_active_record_migrations.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:50:00 +0000</pubDate>
+      <itunes:duration>0:58:46</itunes:duration>
+    </item>
+    <item>
+      <title>Active Record の複数データベース対応</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/34_active_record_multiple_databases.mp3" length="14683902" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/34_active_record_multiple_databases.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>0:20:22</itunes:duration>
+    </item>
+    <item>
+      <title>Rails エンジン入門</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/53_engines.mp3" length="23221861" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/53_engines.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 09:10:00 +0000</pubDate>
+      <itunes:duration>0:48:22</itunes:duration>
+    </item>
+    <item>
+      <title>Rails アプリケーションのエラー通知</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/54_error_reporting.mp3" length="7905534" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/54_error_reporting.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 09:20:00 +0000</pubDate>
+      <itunes:duration>0:08:12</itunes:duration>
+    </item>
+    <item>
+      <title>Ruby on Rails のメンテナンスポリシー</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/63_maintenance_policy.mp3" length="6657534" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/63_maintenance_policy.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 09:30:00 +0000</pubDate>
+      <itunes:duration>0:06:54</itunes:duration>
+    </item>
+    <item>
+      <title>デプロイ用パフォーマンスチューニング</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/73_tuning_performance_for_deployment.mp3" length="15975582" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/73_tuning_performance_for_deployment.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 09:40:00 +0000</pubDate>
+      <itunes:duration>0:18:59</itunes:duration>
+    </item>
+    <item>
+      <title>Webpacker の概要</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/75_webpacker.mp3" length="14447742" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/rails-guides-2026-12/75_webpacker.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 09:50:00 +0000</pubDate>
+      <itunes:duration>0:15:01</itunes:duration>
+    </item>
+  </channel>
+</rss>
