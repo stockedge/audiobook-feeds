@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HOL4入門ガイド ― 対話操作と基本的な証明（日本語訳）オーディオブック</title>
+    <link>https://hol-theorem-prover.org/</link>
+    <description>HOL4公式ドキュメント「Guide to HOL4 interaction and basic proofs」の日本語訳音声版。コードブロック・表は読み上げを省略。全5章・約15分。Copyright 1985--2023 by the HOL4 CONTRIBUTORS（修正BSD相当）。出典: https://hol-theorem-prover.org/docs/trindemossen-2/Interaction-emacs/print</description>
+    <language>ja</language>
+    <itunes:author>HOL4 Contributors</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>第1章 はじめに</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_01_intro.mp3" length="691940" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_01_intro.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>0:00:42</itunes:duration>
+    </item>
+    <item>
+      <title>第2章 Emacs経由でのHOL4との対話</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_02_emacs.mp3" length="7075940" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_02_emacs.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:01:00 +0000</pubDate>
+      <itunes:duration>0:07:21</itunes:duration>
+    </item>
+    <item>
+      <title>第3章 定理と理論の検索</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_03_search.mp3" length="1975652" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_03_search.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:02:00 +0000</pubDate>
+      <itunes:duration>0:02:02</itunes:duration>
+    </item>
+    <item>
+      <title>第4章 よく使う証明タクティク</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_04_tactics.mp3" length="3934820" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_04_tactics.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:03:00 +0000</pubDate>
+      <itunes:duration>0:04:05</itunes:duration>
+    </item>
+    <item>
+      <title>第5章 さらに読むために・一般的な助言</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_05_reading.mp3" length="978788" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/hol4-guide-ja-2026-12/hol4_05_reading.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:04:00 +0000</pubDate>
+      <itunes:duration>0:01:00</itunes:duration>
+    </item>
+  </channel>
+</rss>
