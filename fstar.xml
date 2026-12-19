@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Proof-Oriented Programming in F* 日本語版 オーディオブック</title>
+    <link>https://fstar-lang.org/tutorial/book/index.html</link>
+    <description>Proof-Oriented Programming in F*（原著 Nikhil Swamy, Guido Martínez, Aseem Rastogi ほか、Apache License 2.0）の日本語訳音声版。機械翻訳を基に技術用語を統一。コードブロック・数式は読み上げを省略。全63章・約13.3時間。原典: https://fstar-lang.org/tutorial/book/index.html</description>
+    <language>ja</language>
+    <itunes:author>Nikhil Swamy, Guido Martínez, Aseem Rastogi</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Proof-Oriented Programming in F*（F*における証明指向プログラミング）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_00_index.mp3" length="1726052" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_00_index.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>0:01:46</itunes:duration>
+    </item>
+    <item>
+      <title>本書の構成</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_01_structure.mp3" length="5838308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_01_structure.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:01:00 +0000</pubDate>
+      <itunes:duration>0:06:03</itunes:duration>
+    </item>
+    <item>
+      <title>序論</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_02_intro.mp3" length="14805860" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_02_intro.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:02:00 +0000</pubDate>
+      <itunes:duration>0:20:32</itunes:duration>
+    </item>
+    <item>
+      <title>第I部 全関数によるプログラミングと証明</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_03_part1_part1.mp3" length="2010212" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_03_part1_part1.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:03:00 +0000</pubDate>
+      <itunes:duration>0:02:04</itunes:duration>
+    </item>
+    <item>
+      <title>出発点：F*プログラムの基礎</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_04_part1_part1_getting_off_the_ground.mp3" length="15290660" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_04_part1_part1_getting_off_the_ground.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:04:00 +0000</pubDate>
+      <itunes:duration>0:25:27</itunes:duration>
+    </item>
+    <item>
+      <title>多相性と型推論</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_05_part1_part1_polymorphism.mp3" length="5805668" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_05_part1_part1_polymorphism.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:05:00 +0000</pubDate>
+      <itunes:duration>0:06:01</itunes:duration>
+    </item>
+    <item>
+      <title>等しさ（Equality）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_06_part1_part1_equality.mp3" length="3551588" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_06_part1_part1_equality.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:06:00 +0000</pubDate>
+      <itunes:duration>0:03:40</itunes:duration>
+    </item>
+    <item>
+      <title>SMTソルバとのインターフェース</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_07_part1_part1_prop_assertions.mp3" length="14694500" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_07_part1_part1_prop_assertions.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:07:00 +0000</pubDate>
+      <itunes:duration>0:15:17</itunes:duration>
+    </item>
+    <item>
+      <title>帰納的型とパターンマッチ</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_08_part1_part1_inductives.mp3" length="12245732" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_08_part1_part1_inductives.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:08:00 +0000</pubDate>
+      <itunes:duration>0:12:44</itunes:duration>
+    </item>
+    <item>
+      <title>停止性の証明</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_09_part1_part1_termination.mp3" length="12817892" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_09_part1_part1_termination.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:09:00 +0000</pubDate>
+      <itunes:duration>0:13:19</itunes:duration>
+    </item>
+    <item>
+      <title>補題と帰納法による証明</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_10_part1_part1_lemmas.mp3" length="15732068" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_10_part1_part1_lemmas.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>0:16:21</itunes:duration>
+    </item>
+    <item>
+      <title>ケーススタディ：クイックソート</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_11_part1_part1_quicksort.mp3" length="13623140" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_11_part1_part1_quicksort.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:11:00 +0000</pubDate>
+      <itunes:duration>0:14:10</itunes:duration>
+    </item>
+    <item>
+      <title>プログラムの実行</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_12_part1_part1_execution.mp3" length="9854180" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_12_part1_part1_execution.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:12:00 +0000</pubDate>
+      <itunes:duration>0:10:14</itunes:duration>
+    </item>
+    <item>
+      <title>まとめ（第I部）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_13_part1_part1_wrap.mp3" length="1674212" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_13_part1_part1_wrap.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:13:00 +0000</pubDate>
+      <itunes:duration>0:01:43</itunes:duration>
+    </item>
+    <item>
+      <title>第II部 帰納的型によるデータ・証明・計算の表現</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_14_part2_part2.mp3" length="5945828" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_14_part2_part2.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:14:00 +0000</pubDate>
+      <itunes:duration>0:06:10</itunes:duration>
+    </item>
+    <item>
+      <title>帰納的型定義</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_15_part2_part2_inductive_type_families.mp3" length="10314212" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_15_part2_part2_inductive_type_families.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:15:00 +0000</pubDate>
+      <itunes:duration>0:10:43</itunes:duration>
+    </item>
+    <item>
+      <title>長さで添字付けされたリスト</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_16_part2_part2_vectors.mp3" length="10953188" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_16_part2_part2_vectors.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:16:00 +0000</pubDate>
+      <itunes:duration>0:11:23</itunes:duration>
+    </item>
+    <item>
+      <title>マークル木（Merkle Trees）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_17_part2_part2_merkle.mp3" length="13479908" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_17_part2_part2_merkle.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:17:00 +0000</pubDate>
+      <itunes:duration>0:14:01</itunes:duration>
+    </item>
+    <item>
+      <title>等式型（Equality Types）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_18_part2_part2_equality.mp3" length="15831428" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_18_part2_part2_equality.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:18:00 +0000</pubDate>
+      <itunes:duration>0:18:49</itunes:duration>
+    </item>
+    <item>
+      <title>構成的結合子と古典的結合子</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_19_part2_part2_logical_connectives.mp3" length="14383460" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_19_part2_part2_logical_connectives.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:19:00 +0000</pubDate>
+      <itunes:duration>0:14:57</itunes:duration>
+    </item>
+    <item>
+      <title>単純型付きラムダ計算</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_20_part2_part2_stlc.mp3" length="16145924" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_20_part2_part2_stlc.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:20:00 +0000</pubDate>
+      <itunes:duration>0:22:23</itunes:duration>
+    </item>
+    <item>
+      <title>高階抽象構文（HOAS）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_21_part2_part2_phoas.mp3" length="11505380" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_21_part2_part2_phoas.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:21:00 +0000</pubDate>
+      <itunes:duration>0:11:57</itunes:duration>
+    </item>
+    <item>
+      <title>整礎関係と停止性</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_22_part2_part2_well_founded.mp3" length="9465188" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_22_part2_part2_well_founded.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:22:00 +0000</pubDate>
+      <itunes:duration>0:09:50</itunes:duration>
+    </item>
+    <item>
+      <title>計算エフェクトの最初のモデル</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_23_part2_part2_par.mp3" length="14548820" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_23_part2_part2_par.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:23:00 +0000</pubDate>
+      <itunes:duration>0:24:12</itunes:duration>
+    </item>
+    <item>
+      <title>宇宙（Universes）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_24_part2_part2_universes.mp3" length="13612580" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_24_part2_part2_universes.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:24:00 +0000</pubDate>
+      <itunes:duration>0:28:19</itunes:duration>
+    </item>
+    <item>
+      <title>第III部 インターフェースと型クラスによるモジュール性</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_25_part3_part3.mp3" length="2420708" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_25_part3_part3.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:25:00 +0000</pubDate>
+      <itunes:duration>0:02:29</itunes:duration>
+    </item>
+    <item>
+      <title>インターフェース</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_26_part3_part3_interfaces.mp3" length="11606372" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_26_part3_part3_interfaces.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:26:00 +0000</pubDate>
+      <itunes:duration>0:12:04</itunes:duration>
+    </item>
+    <item>
+      <title>型クラス（Typeclasses）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_27_part3_part3_typeclasses.mp3" length="15057860" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_27_part3_part3_typeclasses.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:27:00 +0000</pubDate>
+      <itunes:duration>0:25:03</itunes:duration>
+    </item>
+    <item>
+      <title>型クラスで遊ぶ：アラカルトなデータ型</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_28_part3_part3_alacarte.mp3" length="15572708" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_28_part3_part3_alacarte.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:28:00 +0000</pubDate>
+      <itunes:duration>0:16:11</itunes:duration>
+    </item>
+    <item>
+      <title>第IV部 計算エフェクト</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_29_part4_part4.mp3" length="3048548" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_29_part4_part4.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:29:00 +0000</pubDate>
+      <itunes:duration>0:03:09</itunes:duration>
+    </item>
+    <item>
+      <title>依存性を追跡する計算型</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_30_part4_part4_background.mp3" length="5235428" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_30_part4_part4_background.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:30:00 +0000</pubDate>
+      <itunes:duration>0:05:25</itunes:duration>
+    </item>
+    <item>
+      <title>全計算のエフェクト（Tot）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_31_part4_part4_computation_types_and_tot.mp3" length="4674788" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_31_part4_part4_computation_types_and_tot.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:31:00 +0000</pubDate>
+      <itunes:duration>0:04:50</itunes:duration>
+    </item>
+    <item>
+      <title>消去とGhostエフェクト</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_32_part4_part4_ghost.mp3" length="16199348" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_32_part4_part4_ghost.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:32:00 +0000</pubDate>
+      <itunes:duration>0:19:15</itunes:duration>
+    </item>
+    <item>
+      <title>発散、すなわち非停止（Div）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_33_part4_part4_div.mp3" length="16292420" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_33_part4_part4_div.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:33:00 +0000</pubDate>
+      <itunes:duration>0:19:22</itunes:duration>
+    </item>
+    <item>
+      <title>プリミティブなエフェクトの精密化</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_34_part4_part4_pure.mp3" length="15892580" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_34_part4_part4_pure.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:34:00 +0000</pubDate>
+      <itunes:duration>0:33:04</itunes:duration>
+    </item>
+    <item>
+      <title>第V部 Meta-F*によるタクティクとメタプログラミング</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_35_part5_part5.mp3" length="2191460" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_35_part5_part5.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:35:00 +0000</pubDate>
+      <itunes:duration>0:02:15</itunes:duration>
+    </item>
+    <item>
+      <title>タクティク概観</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_36_part5_part5_meta.mp3" length="15114020" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_36_part5_part5_meta.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:36:00 +0000</pubDate>
+      <itunes:duration>0:25:09</itunes:duration>
+    </item>
+    <item>
+      <title>第VI部 Pulse：並行分離論理における証明指向プログラミング</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_37_pulse_pulse.mp3" length="3182948" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_37_pulse_pulse.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:37:00 +0000</pubDate>
+      <itunes:duration>0:03:17</itunes:duration>
+    </item>
+    <item>
+      <title>Codespacesで始める</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_38_pulse_pulse_getting_started.mp3" length="3328868" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_38_pulse_pulse_getting_started.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:38:00 +0000</pubDate>
+      <itunes:duration>0:03:26</itunes:duration>
+    </item>
+    <item>
+      <title>Pulseの基礎</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_39_pulse_pulse_ch1.mp3" length="11358308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_39_pulse_pulse_ch1.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:39:00 +0000</pubDate>
+      <itunes:duration>0:11:48</itunes:duration>
+    </item>
+    <item>
+      <title>可変参照（Mutable References）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_40_pulse_pulse_ch2.mp3" length="14398820" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_40_pulse_pulse_ch2.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:40:00 +0000</pubDate>
+      <itunes:duration>0:14:58</itunes:duration>
+    </item>
+    <item>
+      <title>存在量化（Existential Quantification）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_41_pulse_pulse_existentials.mp3" length="4739300" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_41_pulse_pulse_existentials.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:41:00 +0000</pubDate>
+      <itunes:duration>0:04:54</itunes:duration>
+    </item>
+    <item>
+      <title>ユーザ定義述語</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_42_pulse_pulse_user_defined_predicates.mp3" length="7089380" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_42_pulse_pulse_user_defined_predicates.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:42:00 +0000</pubDate>
+      <itunes:duration>0:07:21</itunes:duration>
+    </item>
+    <item>
+      <title>条件分岐（Conditionals）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_43_pulse_pulse_conditionals.mp3" length="6160100" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_43_pulse_pulse_conditionals.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:43:00 +0000</pubDate>
+      <itunes:duration>0:06:23</itunes:duration>
+    </item>
+    <item>
+      <title>ループと再帰</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_44_pulse_pulse_loops.mp3" length="7276388" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_44_pulse_pulse_loops.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:44:00 +0000</pubDate>
+      <itunes:duration>0:07:33</itunes:duration>
+    </item>
+    <item>
+      <title>可変配列（Mutable Arrays）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_45_pulse_pulse_arrays.mp3" length="8720612" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_45_pulse_pulse_arrays.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:45:00 +0000</pubDate>
+      <itunes:duration>0:09:03</itunes:duration>
+    </item>
+    <item>
+      <title>Ghost計算</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_46_pulse_pulse_ghost.mp3" length="11184740" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_46_pulse_pulse_ghost.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:46:00 +0000</pubDate>
+      <itunes:duration>0:11:37</itunes:duration>
+    </item>
+    <item>
+      <title>高階関数</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_47_pulse_pulse_higher_order.mp3" length="5036132" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_47_pulse_pulse_higher_order.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:47:00 +0000</pubDate>
+      <itunes:duration>0:05:13</itunes:duration>
+    </item>
+    <item>
+      <title>含意と全称量化</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_48_pulse_pulse_implication_and_forall.mp3" length="8031332" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_48_pulse_pulse_implication_and_forall.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:48:00 +0000</pubDate>
+      <itunes:duration>0:08:20</itunes:duration>
+    </item>
+    <item>
+      <title>連結リスト（Linked Lists）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_49_pulse_pulse_linked_list.mp3" length="11342948" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_49_pulse_pulse_linked_list.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:49:00 +0000</pubDate>
+      <itunes:duration>0:11:47</itunes:duration>
+    </item>
+    <item>
+      <title>アトミック操作と不変条件</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_50_pulse_pulse_atomics_and_invariants.mp3" length="15675860" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_50_pulse_pulse_atomics_and_invariants.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:50:00 +0000</pubDate>
+      <itunes:duration>0:18:38</itunes:duration>
+    </item>
+    <item>
+      <title>スピンロック（Spin Locks）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_51_pulse_pulse_spin_lock.mp3" length="6544100" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_51_pulse_pulse_spin_lock.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:51:00 +0000</pubDate>
+      <itunes:duration>0:06:47</itunes:duration>
+    </item>
+    <item>
+      <title>並行インクリメント</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_52_pulse_pulse_parallel_increment.mp3" length="14708852" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_52_pulse_pulse_parallel_increment.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:52:00 +0000</pubDate>
+      <itunes:duration>0:17:29</itunes:duration>
+    </item>
+    <item>
+      <title>抽出（Extraction）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_53_pulse_pulse_extraction.mp3" length="7223780" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_53_pulse_pulse_extraction.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:53:00 +0000</pubDate>
+      <itunes:duration>0:07:30</itunes:duration>
+    </item>
+    <item>
+      <title>第VII部 エージェントによる証明指向プログラミング</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_54_agentic_agentic.mp3" length="3550820" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_54_agentic_agentic.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:54:00 +0000</pubDate>
+      <itunes:duration>0:03:40</itunes:duration>
+    </item>
+    <item>
+      <title>はじめに（Agentic）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_55_agentic_agentic_getting_started.mp3" length="5934308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_55_agentic_agentic_getting_started.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:55:00 +0000</pubDate>
+      <itunes:duration>0:06:09</itunes:duration>
+    </item>
+    <item>
+      <title>ルーブリック、テンプレート、監査</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_56_agentic_agentic_rubrics_templates_audits.mp3" length="7806308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_56_agentic_agentic_rubrics_templates_audits.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:56:00 +0000</pubDate>
+      <itunes:duration>0:08:06</itunes:duration>
+    </item>
+    <item>
+      <title>抽象化とルーブリックについて</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_57_agentic_agentic_sorting_algorithms.mp3" length="14099300" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_57_agentic_agentic_sorting_algorithms.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:57:00 +0000</pubDate>
+      <itunes:duration>0:14:39</itunes:duration>
+    </item>
+    <item>
+      <title>テンプレートとしてのルーブリック</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_58_agentic_agentic_rubrics_as_templates.mp3" length="9113060" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_58_agentic_agentic_rubrics_as_templates.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:58:00 +0000</pubDate>
+      <itunes:duration>0:09:28</itunes:duration>
+    </item>
+    <item>
+      <title>ステートフルなサービス</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_59_agentic_agentic_state_machines.mp3" length="15159092" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_59_agentic_agentic_state_machines.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:59:00 +0000</pubDate>
+      <itunes:duration>0:18:01</itunes:duration>
+    </item>
+    <item>
+      <title>検証済みTLS 1.3クライアントとサーバ</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_60_agentic_agentic_tls.mp3" length="15151028" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_60_agentic_agentic_tls.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+      <itunes:duration>0:18:00</itunes:duration>
+    </item>
+    <item>
+      <title>第VIII部 内部の仕組み（Under the Hood）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_61_under_the_hood_under_the_hood.mp3" length="385508" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_61_under_the_hood_under_the_hood.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 13:01:00 +0000</pubDate>
+      <itunes:duration>0:00:22</itunes:duration>
+    </item>
+    <item>
+      <title>F*がZ3をどう使うか</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_62_under_the_hood_uth_smt.mp3" length="35123595" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/fstar-ja-2026-12/fstar_62_under_the_hood_uth_smt.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 13:02:00 +0000</pubDate>
+      <itunes:duration>1:13:10</itunes:duration>
+    </item>
+  </channel>
+</rss>
