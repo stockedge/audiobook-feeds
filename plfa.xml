@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Programming Language Foundations in Agda 日本語版 オーディオブック</title>
+    <link>https://plfa.github.io/</link>
+    <description>Programming Language Foundations in Agda（原著 Wen Kokke, Jeremy Siek, Philip Wadler、CC BY 4.0）の日本語訳音声版。コードブロックは読み上げを省略。全30章・約9.9時間</description>
+    <language>ja</language>
+    <itunes:author>stockedge</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>献辞</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/01_Dedication.mp3" length="231140" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/01_Dedication.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:duration>0:00:13</itunes:duration>
+    </item>
+    <item>
+      <title>序文</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/02_Preface.mp3" length="6439268" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/02_Preface.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:10:00 +0000</pubDate>
+      <itunes:duration>0:06:41</itunes:duration>
+    </item>
+    <item>
+      <title>はじめに（Getting Started）</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/03_GettingStarted.mp3" length="14828132" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/03_GettingStarted.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:20:00 +0000</pubDate>
+      <itunes:duration>0:15:25</itunes:duration>
+    </item>
+    <item>
+      <title>Naturals：自然数</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/04_Naturals.mp3" length="18926859" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/04_Naturals.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:30:00 +0000</pubDate>
+      <itunes:duration>0:39:25</itunes:duration>
+    </item>
+    <item>
+      <title>Induction：帰納法による証明</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/05_Induction.mp3" length="14663396" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/05_Induction.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:40:00 +0000</pubDate>
+      <itunes:duration>0:30:30</itunes:duration>
+    </item>
+    <item>
+      <title>Relations：関係の帰納的定義</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/06_Relations.mp3" length="13759460" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/06_Relations.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:50:00 +0000</pubDate>
+      <itunes:duration>0:28:37</itunes:duration>
+    </item>
+    <item>
+      <title>Equality：等式と等式推論</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/07_Equality.mp3" length="15373460" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/07_Equality.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>0:25:35</itunes:duration>
+    </item>
+    <item>
+      <title>Isomorphism：同型と埋め込み</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/08_Isomorphism.mp3" length="9634148" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/08_Isomorphism.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:10:00 +0000</pubDate>
+      <itunes:duration>0:10:00</itunes:duration>
+    </item>
+    <item>
+      <title>Connectives：連言・選言・含意</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/09_Connectives.mp3" length="15273620" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/09_Connectives.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:20:00 +0000</pubDate>
+      <itunes:duration>0:25:25</itunes:duration>
+    </item>
+    <item>
+      <title>Negation：否定――直観主義論理と古典論理</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/10_Negation.mp3" length="15758180" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/10_Negation.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0000</pubDate>
+      <itunes:duration>0:16:23</itunes:duration>
+    </item>
+    <item>
+      <title>Quantifiers：全称と存在</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/11_Quantifiers.mp3" length="15017972" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/11_Quantifiers.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:40:00 +0000</pubDate>
+      <itunes:duration>0:17:51</itunes:duration>
+    </item>
+    <item>
+      <title>Decidable：ブール値と決定手続き</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/12_Decidable.mp3" length="14271620" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/12_Decidable.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:50:00 +0000</pubDate>
+      <itunes:duration>0:23:45</itunes:duration>
+    </item>
+    <item>
+      <title>Lists：リストと高階関数</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/13_Lists.mp3" length="15403940" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/13_Lists.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>0:25:38</itunes:duration>
+    </item>
+    <item>
+      <title>Lambda：ラムダ計算入門</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/14_Lambda.mp3" length="20820939" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/14_Lambda.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:10:00 +0000</pubDate>
+      <itunes:duration>0:43:22</itunes:duration>
+    </item>
+    <item>
+      <title>Properties：進行と保存</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/15_Properties.mp3" length="18930315" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/15_Properties.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:20:00 +0000</pubDate>
+      <itunes:duration>0:39:26</itunes:duration>
+    </item>
+    <item>
+      <title>DeBruijn：本来的に型付けされた de Bruijn 表現</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/16_DeBruijn.mp3" length="14565860" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/16_DeBruijn.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:30:00 +0000</pubDate>
+      <itunes:duration>0:30:18</itunes:duration>
+    </item>
+    <item>
+      <title>More：単純型付きラムダ計算の追加の構成要素</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/17_More.mp3" length="9707108" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/17_More.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:40:00 +0000</pubDate>
+      <itunes:duration>0:10:05</itunes:duration>
+    </item>
+    <item>
+      <title>Bisimulation：簡約系の関係付け</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/18_Bisimulation.mp3" length="11363300" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/18_Bisimulation.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:50:00 +0000</pubDate>
+      <itunes:duration>0:11:48</itunes:duration>
+    </item>
+    <item>
+      <title>Inference：双方向型推論</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/19_Inference.mp3" length="14926436" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/19_Inference.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>0:31:03</itunes:duration>
+    </item>
+    <item>
+      <title>Untyped：完全な正規化を備えた型なしラムダ計算</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/20_Untyped.mp3" length="14576036" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/20_Untyped.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 08:10:00 +0000</pubDate>
+      <itunes:duration>0:20:12</itunes:duration>
+    </item>
+    <item>
+      <title>Confluence：型なしラムダ計算の合流性</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/21_Confluence.mp3" length="16366820" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/21_Confluence.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 08:20:00 +0000</pubDate>
+      <itunes:duration>0:17:01</itunes:duration>
+    </item>
+    <item>
+      <title>BigStep：型なしラムダ計算の大ステップ意味論</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/22_BigStep.mp3" length="13744868" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/22_BigStep.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:00 +0000</pubDate>
+      <itunes:duration>0:14:17</itunes:duration>
+    </item>
+    <item>
+      <title>Denotational：型なしラムダ計算の表示的意味論</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/23_Denotational.mp3" length="20334411" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/23_Denotational.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 08:40:00 +0000</pubDate>
+      <itunes:duration>0:42:21</itunes:duration>
+    </item>
+    <item>
+      <title>Compositional：表示的意味論は合成的である</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/24_Compositional.mp3" length="11274212" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/24_Compositional.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 08:50:00 +0000</pubDate>
+      <itunes:duration>0:11:43</itunes:duration>
+    </item>
+    <item>
+      <title>Soundness：表示的意味論に対する簡約の健全性</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/25_Soundness.mp3" length="15774980" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/25_Soundness.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>0:18:45</itunes:duration>
+    </item>
+    <item>
+      <title>Adequacy：操作的意味論に対する表示的意味論の妥当性</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/26_Adequacy.mp3" length="15312980" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/26_Adequacy.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 09:10:00 +0000</pubDate>
+      <itunes:duration>0:18:12</itunes:duration>
+    </item>
+    <item>
+      <title>ContextualEquivalence：表示的等しさは文脈同値を導く</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/27_ContextualEquivalence.mp3" length="2853092" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/27_ContextualEquivalence.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 09:20:00 +0000</pubDate>
+      <itunes:duration>0:02:57</itunes:duration>
+    </item>
+    <item>
+      <title>Substitution（付録）：型なしラムダ計算における代入</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/28_Substitution.mp3" length="15944420" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/28_Substitution.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 09:30:00 +0000</pubDate>
+      <itunes:duration>0:16:35</itunes:duration>
+    </item>
+    <item>
+      <title>謝辞</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/29_Acknowledgements.mp3" length="1250660" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/29_Acknowledgements.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 09:40:00 +0000</pubDate>
+      <itunes:duration>0:01:16</itunes:duration>
+    </item>
+    <item>
+      <title>フォント</title>
+      <enclosure url="https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/30_Fonts.mp3" length="409700" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/stockedge/audiobook-feeds/releases/download/plfa-2026-12/30_Fonts.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 09:50:00 +0000</pubDate>
+      <itunes:duration>0:00:24</itunes:duration>
+    </item>
+  </channel>
+</rss>
